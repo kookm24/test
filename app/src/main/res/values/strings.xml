@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NumericKeypadDemo</string>
+    <string name="hint_input">숫자를 입력하세요</string>
+    <string name="done">완료</string>
+</resources>

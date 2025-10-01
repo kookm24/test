@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center"
+        android:weightSum="3">
+        <TextView style="@style/KeyBtn" android:id="@+id/key1" android:text="1" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key2" android:text="2" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key3" android:text="3" android:layout_weight="1"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center"
+        android:weightSum="3">
+        <TextView style="@style/KeyBtn" android:id="@+id/key4" android:text="4" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key5" android:text="5" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key6" android:text="6" android:layout_weight="1"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center"
+        android:weightSum="3">
+        <TextView style="@style/KeyBtn" android:id="@+id/key7" android:text="7" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key8" android:text="8" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key9" android:text="9" android:layout_weight="1"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center"
+        android:weightSum="3">
+        <TextView style="@style/KeyBtn" android:id="@+id/keyDel" android:text="⌫" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/key0" android:text="0" android:layout_weight="1"/>
+        <TextView style="@style/KeyBtn" android:id="@+id/keyDone" android:text="@string/done" android:layout_weight="1"/>
+    </LinearLayout>
+
+</LinearLayout>
